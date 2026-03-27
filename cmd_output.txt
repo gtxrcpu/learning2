@@ -1,0 +1,1145 @@
+﻿≡ƒÜÇ Running Tryout Test Suites...
+
+
+   PASS  Tests\Feature\Tryout\ActivityLogTest
+  Γ£ô soal creation isΓÇª  15.36s  
+  Γ£ô soal update is logΓÇª 0.07s  
+  Γ£ô soal deletion is lΓÇª 0.08s  
+  Γ£ô answer submissionΓÇª  0.08s  
+  Γ£ô tryout start is loΓÇª 0.06s  
+  Γ£ô tryout finish is lΓÇª 0.06s  
+  Γ£ô log includes ip adΓÇª 0.06s  
+  Γ£ô log filters sensitΓÇª 0.06s  
+  Γ£ô activity logs cannΓÇª 0.08s  
+  Γ£ô activity logs cannΓÇª 0.05s  
+  Γ£ô activity logger seΓÇª 0.06s  
+
+   FAIL  Tests\Feature\Tryout\BulkUploadTest
+  Γ¿» bulk upload excelΓÇª  0.24s  
+  Γ¿» bulk upload csv wiΓÇª 0.09s  
+  Γ¿» bulk upload word vΓÇª 0.12s  
+  Γ¿» bulk upload invaliΓÇª 0.09s  
+  Γ¿» bulk upload detectΓÇª 0.09s  
+  Γ¿» bulk upload detectΓÇª 0.08s  
+  Γ¿» bulk upload invaliΓÇª 0.06s  
+  Γ¿» bulk upload emptyΓÇª  0.06s  
+  Γ¿» bulk upload savesΓÇª  0.12s  
+  Γ¿» bulk upload createΓÇª 0.08s  
+  Γ¿» bulk upload logs sΓÇª 0.09s  
+  Γ¿» bulk upload 100 quΓÇª 0.08s  
+
+   PASS  Tests\Feature\Tryout\DataIntegrityValidationTest
+  Γ£ô all jawaban have vΓÇª 0.18s  
+  Γ£ô all pengumpulan haΓÇª 0.12s  
+  Γ£ô jumlah soal matcheΓÇª 0.09s  
+  Γ£ô total nilai matcheΓÇª 0.13s  
+  Γ£ô multiple answer haΓÇª 0.08s  
+  Γ£ô all pengumpulan haΓÇª 0.10s  
+  Γ£ô no orphaned recordΓÇª 0.09s  
+
+   PASS  Tests\Feature\Tryout\DatabaseIntegrityTest
+  Γ£ô soal creation is tΓÇª 0.07s  
+  Γ£ô transaction rollbaΓÇª 0.09s  
+  Γ£ô soal deletion cascΓÇª 0.07s  
+  Γ£ô soal deletion updaΓÇª 0.11s  
+  Γ£ô tryout finish is aΓÇª 0.08s  
+  Γ£ô concurrent answerΓÇª  0.09s  
+  Γ£ô foreign key constrΓÇª 0.07s  
+  Γ£ô foreign key constrΓÇª 0.05s  
+  Γ£ô foreign key constrΓÇª 0.07s  
+  Γ£ô data type consisteΓÇª 0.08s  
+  Γ£ô schema column typeΓÇª 0.09s  
+
+   FAIL  Tests\Feature\Tryout\EdgeCaseTest
+  Γ¿» bulk upload oversiΓÇª 0.11s  
+  Γ£ô unauthorized tryouΓÇª 0.08s  
+  Γ£ô answer submissionΓÇª  0.10s  
+  Γ£ô answer submissionΓÇª  0.10s  
+  Γ£ô database connectioΓÇª 0.07s  
+  Γ¿» corrupt bulk uploaΓÇª 0.07s  
+  Γ¿» special charactersΓÇª 0.05s  
+  Γ¿» very long essay anΓÇª 0.08s  
+  Γ¿» invalid session toΓÇª 0.08s  
+  Γ¿» empty bulk uploadΓÇª  0.05s  
+  Γ¿» concurrent answerΓÇª  0.09s  
+
+   FAIL  Tests\Feature\Tryout\JawabanInputTest
+  Γ¿» answer single choiΓÇª 0.08s  
+  Γ¿» answer multiple chΓÇª 0.11s  
+  Γ¿» update existing anΓÇª 0.09s  
+  Γ¿» answer essay questΓÇª 0.09s  
+  Γ¿» answer with invaliΓÇª 0.08s  
+  Γ¿» answer updates sisΓÇª 0.09s  
+  Γ¿» answer updates lasΓÇª 0.10s  
+  Γ¿» answer updates staΓÇª 0.10s  
+  Γ¿» update multiple chΓÇª 0.10s  
+  Γ¿» time only update    0.11s  
+
+   PASS  Tests\Feature\Tryout\PerformanceTest
+  Γ£ô tryout list responΓÇª 0.11s  
+  Γ£ô tryout start respoΓÇª 0.21s  
+  Γ£ô answer save responΓÇª 0.09s  
+  Γ£ô bulk upload 100 quΓÇª 0.06s  
+  Γ£ô tryout finish respΓÇª 0.27s  
+  Γ£ô cache improves perΓÇª 0.14s  
+  Γ£ô database query optΓÇª 0.50s  
+  Γ£ô overall performancΓÇª 0.25s  
+
+   PASS  Tests\Feature\Tryout\SetupTest
+  Γ£ô database migrationΓÇª 0.08s  
+  Γ£ô factories create vΓÇª 0.08s  
+  Γ£ô helper methods worΓÇª 0.07s  
+  Γ£ô fake storage is coΓÇª 0.06s  
+  Γ£ô authentication helΓÇª 0.07s  
+  Γ£ô performance measurΓÇª 0.15s  
+
+   FAIL  Tests\Feature\Tryout\SoalInputTest
+  Γ¿» create soal pilihaΓÇª 0.09s  
+  Γ¿» create soal essayΓÇª  0.07s  
+  Γ¿» create soal with eΓÇª 0.07s  
+  Γ¿» create soal with iΓÇª 0.08s  
+  Γ¿» create soal withouΓÇª 0.09s  
+  Γ¿» upload question imΓÇª 0.08s  
+  Γ¿» upload question imΓÇª 0.10s  
+  Γ¿» soal creation updaΓÇª 0.07s  
+  Γ¿» soal creation logsΓÇª 0.07s  
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:74
+     70Γûò             'sesi_id' => $this->sesi->id,
+     71Γûò             'file' => $file,
+     72Γûò         ]);
+     73Γûò 
+  Γ₧£  74Γûò         $response->assertStatus(200);
+     75Γûò         $response->assertJson([
+     76Γûò             'success' => true,
+     77Γûò         ]);
+     78Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:121
+    117Γûò             'sesi_id' => $this->sesi->id,
+    118Γûò             'file' => $file,
+    119Γûò         ]);
+    120Γûò 
+  Γ₧£ 121Γûò         $response->assertStatus(200);
+    122Γûò         $response->assertJson([
+    123Γûò             'success' => true,
+    124Γûò         ]);
+    125Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:174
+    170Γûò             'sesi_id' => $this->sesi->id,
+    171Γûò             'file' => $file,
+    172Γûò         ]);
+    173Γûò 
+  Γ₧£ 174Γûò         $response->assertStatus(200);
+    175Γûò         $response->assertJson([
+    176Γûò             'success' => true,
+    177Γûò         ]);
+    178Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:212
+    208Γûò             'sesi_id' => $this->sesi->id,
+    209Γûò             'file' => $file,
+    210Γûò         ]);
+    211Γûò 
+  Γ₧£ 212Γûò         $response->assertStatus(422);
+    213Γûò         $response->assertJson([
+    214Γûò             'success' => false,
+    215Γûò         ]);
+    216Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:253
+    249Γûò             'sesi_id' => $this->sesi->id,
+    250Γûò             'file' => $file,
+    251Γûò         ]);
+    252Γûò 
+  Γ₧£ 253Γûò         $response->assertStatus(200);
+    254Γûò         
+    255Γûò         $data = $response->json('data');
+    256Γûò         $this->assertEquals(2, $data['counts']['total']);
+    257Γûò         $this->assertEquals(1, $data['counts']['valid']); // Only 1 valid (non-duplicate)
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:294
+    290Γûò             'sesi_id' => $this->sesi->id,
+    291Γûò             'file' => $file,
+    292Γûò         ]);
+    293Γûò 
+  Γ₧£ 294Γûò         $response->assertStatus(200);
+    295Γûò         
+    296Γûò         $data = $response->json('data');
+    297Γûò         $this->assertEquals(2, $data['counts']['total']);
+    298Γûò         $this->assertEquals(1, $data['counts']['valid']); // Only first occurrence is valid
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:331
+    327Γûò             'sesi_id' => $this->sesi->id,
+    328Γûò             'file' => $file,
+    329Γûò         ]);
+    330Γûò 
+  Γ₧£ 331Γûò         $response->assertStatus(200);
+    332Γûò         
+    333Γûò         $data = $response->json('data');
+    334Γûò         $this->assertEquals(1, $data['counts']['total']);
+    335Γûò         $this->assertEquals(0, $data['counts']['valid']);
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:368
+    364Γûò             'sesi_id' => $this->sesi->id,
+    365Γûò             'file' => $file,
+    366Γûò         ]);
+    367Γûò 
+  Γ₧£ 368Γûò         $response->assertStatus(200);
+    369Γûò         
+    370Γûò         $data = $response->json('data');
+    371Γûò         $this->assertEquals(1, $data['counts']['total']);
+    372Γûò         $this->assertEquals(0, $data['counts']['valid']);
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:429
+    425Γûò             'sesi_id' => $this->sesi->id,
+    426Γûò             'parsed_questions' => json_encode($questions),
+    427Γûò         ]);
+    428Γûò 
+  Γ₧£ 429Γûò         $response->assertRedirect();
+    430Γûò         
+    431Γûò         // Verify only valid questions were saved
+    432Γûò         $this->sesi->refresh();
+    433Γûò         $this->assertEquals($initialCount + 2, $this->sesi->soal()->count()); // Only 2 valid questions
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:481
+    477Γûò             'sesi_id' => $this->sesi->id,
+    478Γûò             'file' => $file,
+    479Γûò         ]);
+    480Γûò 
+  Γ₧£ 481Γûò         $response->assertStatus(200);
+    482Γûò         
+    483Γûò         $data = $response->json('data');
+    484Γûò         $backupPath = $data['backup'];
+    485Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILEDΓÇª    ErrorException   
+  Trying to access array offset on null
+
+  at tests\Feature\Tryout\BulkUploadTest.php:542
+    538Γûò         
+    539Γûò         // Store
+    540Γûò         $this->post(route('admin.soal.bulk-store'), [
+    541Γûò             'sesi_id' => $this->sesi->id,
+  Γ₧£ 542Γûò             'parsed_questions' => json_encode($data['items']),
+    543Γûò             'backup_path' => $data['backup'],
+    544Γûò         ]);
+    545Γûò     }
+    546Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\BulkUploadTest.php:576
+    572Γûò             'sesi_id' => $this->sesi->id,
+    573Γûò             'file' => $file,
+    574Γûò         ]);
+    575Γûò         
+  Γ₧£ 576Γûò         $validateResponse->assertStatus(200);
+    577Γûò         $data = $validateResponse->json('data');
+    578Γûò         
+    579Γûò         // Verify all 100 questions are valid
+    580Γûò         $this->assertEquals(100, $data['counts']['total']);
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Session is missing expected key [errors].
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\EdgeCaseTest.php:41
+     37Γûò             'file' => $oversizedFile,
+     38Γûò         ]);
+     39Γûò 
+     40Γûò         // Should return validation error
+  Γ₧£  41Γûò         $response->assertSessionHasErrors('file');
+     42Γûò         
+     43Γûò         // Verify no soal was created
+     44Γûò         $this->assertEquals(0, $this->sesi->soal()->count());
+     45Γûò     }
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+
+  at tests\Feature\Tryout\EdgeCaseTest.php:211
+    207Γûò             'file' => $corruptFile,
+    208Γûò         ]);
+    209Γûò 
+    210Γûò         // Should return error response
+  Γ₧£ 211Γûò         $response->assertStatus(422);
+    212Γûò         $response->assertJson([
+    213Γûò             'success' => false,
+    214Γûò         ]);
+    215Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\EdgeCaseTest.php:250
+    246Γûò                 ['konten' => 'PatentΓäù & Angry ≡ƒÿá', 'is_correct' => false],
+    247Γûò             ],
+    248Γûò         ]);
+    249Γûò 
+  Γ₧£ 250Γûò         $response->assertRedirect();
+    251Γûò         
+    252Γûò         // Verify soal is saved with special characters
+    253Γûò         $soal = Soal::where('sesi_id', $this->sesi->id)->first();
+    254Γûò         $this->assertNotNull($soal);
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+
+  at tests\Feature\Tryout\EdgeCaseTest.php:323
+    319Γûò             $this->assertGreaterThan(5000, strlen($pengumpulan->jawaban_essay), 
+    320Γûò                 'Long essay answer should be saved (at least 5000 chars)');
+    321Γûò         } else {
+    322Γûò             // If rejected, should have validation error
+  Γ₧£ 323Γûò             $response->assertStatus(422);
+    324Γûò             $this->assertTrue(true, 'Long essay answer was properly validated');
+    325Γûò         }
+    326Γûò     }
+    327Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [403] but received 419.
+Failed asserting that 419 is identical to 403.
+
+  at tests\Feature\Tryout\EdgeCaseTest.php:353
+    349Γûò             'session_token' => 'invalid-token-12345',
+    350Γûò         ]);
+    351Γûò 
+    352Γûò         // Should return 403 Forbidden
+  Γ₧£ 353Γûò         $response->assertStatus(403);
+    354Γûò         $response->assertJson(['success' => false]);
+    355Γûò         
+    356Γûò         // Verify no pengumpulan was created
+    357Γûò         $this->assertDatabaseMissing('pengumpulan', [
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Empty file should be rejected
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\EdgeCaseTest.php:383
+    379Γûò             'file' => $emptyFile,
+    380Γûò         ]);
+    381Γûò 
+    382Γûò         // Should return error (file too small or invalid)
+  Γ₧£ 383Γûò         $this->assertTrue(
+    384Γûò             $response->status() === 422 || $response->json('success') === false,
+    385Γûò             'Empty file should be rejected'
+    386Γûò         );
+    387Γûò     }
+
+  1   tests\Feature\Tryout\EdgeCaseTest.php:383
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Unable to find JSON: 
+
+[{
+    "success": true
+}]
+
+within response JSON:
+
+[{
+    "message": "CSRF token mismatch.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\HttpException",
+    "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php",
+    "line": 673,
+    "trace": [
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php",
+            "line": 616,
+            "function": "prepareException",
+            "class": "Illuminate\\Foundation\\Exceptions\\Handler",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\nunomaduro\\collision\\src\\Adapters\\Laravel\\ExceptionHandler.php",
+            "line": 54,
+            "function": "render",
+            "class": "Illuminate\\Foundation\\Exceptions\\Handler",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Pipeline.php",
+            "line": 51,
+            "function": "render",
+            "class": "NunoMaduro\\Collision\\Adapters\\Laravel\\ExceptionHandler",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 224,
+            "function": "handleException",
+            "class": "Illuminate\\Routing\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php",
+            "line": 48,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\View\\Middleware\\ShareErrorsFromSession",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php",
+            "line": 120,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php",
+            "line": 63,
+            "function": "handleStatefulRequest",
+            "class": "Illuminate\\Session\\Middleware\\StartSession",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Session\\Middleware\\StartSession",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php",
+            "line": 36,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php",
+            "line": 74,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Cookie\\Middleware\\EncryptCookies",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 137,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 821,
+            "function": "then",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 800,
+            "function": "runRouteWithinStack",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 764,
+            "function": "runRoute",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 753,
+            "function": "dispatchToRoute",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+            "line": 200,
+            "function": "dispatch",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 180,
+            "function": "Illuminate\\Foundation\\Http\\{closure}",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php",
+            "line": 21,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php",
+            "line": 31,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php",
+            "line": 21,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php",
+            "line": 51,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TrimStrings",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePostSize.php",
+            "line": 27,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\ValidatePostSize",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php",
+            "line": 109,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php",
+            "line": 61,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\HandleCors",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php",
+            "line": 58,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\TrustProxies",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks.php",
+            "line": 22,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePathEncoding.php",
+            "line": 26,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\ValidatePathEncoding",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 137,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+            "line": 175,
+            "function": "then",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+            "line": 144,
+            "function": "sendRequestThroughRouter",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Testing\\Concerns\\MakesHttpRequests.php",
+            "line": 607,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Testing\\Concerns\\MakesHttpRequests.php",
+            "line": 573,
+            "function": "call",
+            "class": "Illuminate\\Foundation\\Testing\\TestCase",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Testing\\Concerns\\MakesHttpRequests.php",
+            "line": 411,
+            "function": "json",
+            "class": "Illuminate\\Foundation\\Testing\\TestCase",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\tests\\Feature\\Tryout\\EdgeCaseTest.php",
+            "line": 406,
+            "function": "postJson",
+            "class": "Illuminate\\Foundation\\Testing\\TestCase",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\src\\Framework\\TestCase.php",
+            "line": 1657,
+            "function": "test_concurrent_answer_submissions",
+            "class": "Tests\\Feature\\Tryout\\EdgeCaseTest",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\src\\Framework\\TestCase.php",
+            "line": 515,
+            "function": "runTest",
+            "class": "PHPUnit\\Framework\\TestCase",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\src\\Framework\\TestRunner\\TestRunner.php",
+            "line": 87,
+            "function": "runBare",
+            "class": "PHPUnit\\Framework\\TestCase",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\src\\Framework\\TestCase.php",
+            "line": 361,
+            "function": "run",
+            "class": "PHPUnit\\Framework\\TestRunner",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\src\\Framework\\TestSuite.php",
+            "line": 369,
+            "function": "run",
+            "class": "PHPUnit\\Framework\\TestCase",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\src\\Framework\\TestSuite.php",
+            "line": 369,
+            "function": "run",
+            "class": "PHPUnit\\Framework\\TestSuite",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\src\\TextUI\\TestRunner.php",
+            "line": 64,
+            "function": "run",
+            "class": "PHPUnit\\Framework\\TestSuite",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\src\\TextUI\\Application.php",
+            "line": 211,
+            "function": "run",
+            "class": "PHPUnit\\TextUI\\TestRunner",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\Maulana yusup\\Documents\\e-learning\\vendor\\phpunit\\phpunit\\phpunit",
+            "line": 104,
+            "function": "run",
+            "class": "PHPUnit\\TextUI\\Application",
+            "type": "->"
+        }
+    ]
+}].
+
+
+Failed asserting that an array has the subset Array &0 [
+    'success' => true,
+].
+--- Expected
++++ Actual
+@@ @@
+       'type' => '->',
+     ),
+   ),
+-  'success' => true,
+ )
+
+  at tests\Feature\Tryout\EdgeCaseTest.php:421
+    417Γûò             'session_token' => $tryoutSession->session_token,
+    418Γûò         ]);
+    419Γûò 
+    420Γûò         // Both should succeed
+  Γ₧£ 421Γûò         $response1->assertJson(['success' => true]);
+    422Γûò         $response2->assertJson(['success' => true]);
+    423Γûò 
+    424Γûò         // Verify both pengumpulan were created
+    425Γûò         $this->assertDatabaseHas('pengumpulan', [
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:87
+     83Γûò             'sisa_waktu' => 1800,
+     84Γûò             'session_token' => $this->tryoutSession->session_token,
+     85Γûò         ]);
+     86Γûò 
+  Γ₧£  87Γûò         $response->assertStatus(200);
+     88Γûò         $response->assertJson(['success' => true, 'type' => 'single']);
+     89Γûò 
+     90Γûò         // Assert pengumpulan is saved with jawaban_id
+     91Γûò         $this->assertDatabaseHas('pengumpulan', [
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:127
+    123Γûò             'sisa_waktu' => 1800,
+    124Γûò             'session_token' => $this->tryoutSession->session_token,
+    125Γûò         ]);
+    126Γûò 
+  Γ₧£ 127Γûò         $response->assertStatus(200);
+    128Γûò         $response->assertJson(['success' => true, 'type' => 'multiple']);
+    129Γûò 
+    130Γûò         // Assert all selected jawaban are saved
+    131Γûò         foreach ($jawabanIds as $jawabanId) {
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Failed asserting that a row in the table [pengumpulan] matches the attributes {
+    "tryout_siswa_id": 20,
+    "soal_id": 50,
+    "jawaban_id": 150
+}.
+
+The table is empty.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:169
+    165Γûò             'session_token' => $this->tryoutSession->session_token,
+    166Γûò         ]);
+    167Γûò 
+    168Γûò         // Verify first answer is saved
+  Γ₧£ 169Γûò         $this->assertDatabaseHas('pengumpulan', [
+    170Γûò             'tryout_siswa_id' => $this->tryoutSession->id,
+    171Γûò             'soal_id' => $this->soalSingleChoice->id,
+    172Γûò             'jawaban_id' => $firstJawaban->id,
+    173Γûò         ]);
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:226
+    222Γûò             'sisa_waktu' => 1800,
+    223Γûò             'session_token' => $this->tryoutSession->session_token,
+    224Γûò         ]);
+    225Γûò 
+  Γ₧£ 226Γûò         $response->assertStatus(200);
+    227Γûò         $response->assertJson(['success' => true]);
+    228Γûò 
+    229Γûò         // Assert pengumpulan is saved with jawaban_essay
+    230Γûò         $this->assertDatabaseHas('pengumpulan', [
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [403] but received 419.
+Failed asserting that 419 is identical to 403.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:264
+    260Γûò             'sisa_waktu' => 1800,
+    261Γûò             'session_token' => 'invalid_token_12345',
+    262Γûò         ]);
+    263Γûò 
+  Γ₧£ 264Γûò         $response->assertStatus(403);
+    265Γûò         $response->assertJson(['success' => false]);
+    266Γûò 
+    267Γûò         // Assert no pengumpulan is saved
+    268Γûò         $this->assertDatabaseMissing('pengumpulan', [
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:296
+    292Γûò             'sisa_waktu' => $newSisaWaktu,
+    293Γûò             'session_token' => $this->tryoutSession->session_token,
+    294Γûò         ]);
+    295Γûò 
+  Γ₧£ 296Γûò         $response->assertStatus(200);
+    297Γûò 
+    298Γûò         // Refresh tryout session and verify sisa_waktu is updated
+    299Γûò         $this->tryoutSession->refresh();
+    300Γûò         $this->assertEquals($newSisaWaktu, $this->tryoutSession->sisa_waktu);
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:328
+    324Γûò             'sisa_waktu' => 1800,
+    325Γûò             'session_token' => $this->tryoutSession->session_token,
+    326Γûò         ]);
+    327Γûò 
+  Γ₧£ 328Γûò         $response->assertStatus(200);
+    329Γûò 
+    330Γûò         // Refresh and verify last_activity is updated
+    331Γûò         $this->tryoutSession->refresh();
+    332Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:366
+    362Γûò             'sisa_waktu' => 1800,
+    363Γûò             'session_token' => $this->tryoutSession->session_token,
+    364Γûò         ]);
+    365Γûò 
+  Γ₧£ 366Γûò         $response->assertStatus(200);
+    367Γûò 
+    368Γûò         // Refresh and verify state is updated
+    369Γûò         $this->tryoutSession->refresh();
+    370Γûò
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Failed asserting that a row in the table [pengumpulan] matches the attributes {
+    "tryout_siswa_id": 26,
+    "soal_id": 69,
+    "jawaban_id": 202
+}.
+
+The table is empty.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:415
+    411Γûò         ]);
+    412Γûò 
+    413Γûò         // Verify first selection is saved
+    414Γûò         foreach ($firstSelection as $jawabanId) {
+  Γ₧£ 415Γûò             $this->assertDatabaseHas('pengumpulan', [
+    416Γûò                 'tryout_siswa_id' => $this->tryoutSession->id,
+    417Γûò                 'soal_id' => $this->soalMultipleChoice->id,
+    418Γûò                 'jawaban_id' => $jawabanId,
+    419Γûò             ]);
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+
+  at tests\Feature\Tryout\JawabanInputTest.php:477
+    473Γûò             'sisa_waktu' => $newSisaWaktu,
+    474Γûò             'session_token' => $this->tryoutSession->session_token,
+    475Γûò         ]);
+    476Γûò 
+  Γ₧£ 477Γûò         $response->assertStatus(200);
+    478Γûò         $response->assertJson(['success' => true]);
+    479Γûò 
+    480Γûò         // Verify sisa_waktu is updated
+    481Γûò         $this->tryoutSession->refresh();
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\SoalInputTest.php:44
+     40Γûò                 ['konten' => 'Medan', 'is_correct' => false],
+     41Γûò             ],
+     42Γûò         ]);
+     43Γûò 
+  Γ₧£  44Γûò         $response->assertRedirect();
+     45Γûò         
+     46Γûò         // Assert soal is saved in database
+     47Γûò         $this->assertDatabaseHas('soal', [
+     48Γûò             'sesi_id' => $this->sesi->id,
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\SoalInputTest.php:85
+     81Γûò             'urutan' => 1,
+     82Γûò             // Don't include jawaban for essay type
+     83Γûò         ]);
+     84Γûò 
+  Γ₧£  85Γûò         $response->assertRedirect();
+     86Γûò         
+     87Γûò         // Assert soal is saved in database
+     88Γûò         $this->assertDatabaseHas('soal', [
+     89Γûò             'sesi_id' => $this->sesi->id,
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Session is missing expected key [errors].
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\SoalInputTest.php:123
+    119Γûò                 ['konten' => 'Option B', 'is_correct' => false],
+    120Γûò             ],
+    121Γûò         ]);
+    122Γûò 
+  Γ₧£ 123Γûò         $response->assertSessionHasErrors('konten');
+    124Γûò         
+    125Γûò         // Assert soal is NOT saved
+    126Γûò         $this->assertDatabaseMissing('soal', [
+    127Γûò             'sesi_id' => $this->sesi->id,
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Session is missing expected key [errors].
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\SoalInputTest.php:153
+    149Γûò                 ['konten' => 'Only one option', 'is_correct' => true],
+    150Γûò             ], // Only 1 option, should fail
+    151Γûò         ]);
+    152Γûò 
+  Γ₧£ 153Γûò         $response->assertSessionHasErrors('jawaban');
+    154Γûò         
+    155Γûò         // Assert soal is NOT saved
+    156Γûò         $this->assertDatabaseMissing('soal', [
+    157Γûò             'konten' => 'Test question?',
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Soal should be created even without correct answer marked
+Failed asserting that null is not null.
+
+  at tests\Feature\Tryout\SoalInputTest.php:191
+    187Γûò 
+    188Γûò         // The system currently allows this (no validation for at least one correct answer)
+    189Γûò         // Verify the soal was created
+    190Γûò         $soal = Soal::where('konten', 'Question without correct answer?')->first();
+  Γ₧£ 191Γûò         $this->assertNotNull($soal, 'Soal should be created even without correct answer marked');
+    192Γûò         
+    193Γûò         // Verify no answer is marked as correct
+    194Γûò         $hasCorrectAnswer = $soal->jawaban->where('is_correct', true)->count() > 0;
+    195Γûò         $this->assertFalse($hasCorrectAnswer,
+
+  1   tests\Feature\Tryout\SoalInputTest.php:191
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\SoalInputTest.php:229
+    225Γûò                 ['konten' => 'Option B', 'is_correct' => false],
+    226Γûò             ],
+    227Γûò         ]);
+    228Γûò 
+  Γ₧£ 229Γûò         $response->assertRedirect();
+    230Γûò         
+    231Γûò         // Assert soal is saved with image path
+    232Γûò         $soal = Soal::where('konten', 'Question with image?')->first();
+    233Γûò         $this->assertNotNull($soal);
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Session is missing expected key [errors].
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\SoalInputTest.php:268
+    264Γûò                 ['konten' => 'Option B', 'is_correct' => false],
+    265Γûò             ],
+    266Γûò         ]);
+    267Γûò 
+  Γ₧£ 268Γûò         $response->assertSessionHasErrors('question_image');
+    269Γûò         
+    270Γûò         // Assert soal is NOT saved
+    271Γûò         $this->assertDatabaseMissing('soal', [
+    272Γûò             'konten' => 'Question with invalid image?',
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Failed asserting that 0 matches expected 1.
+
+  at tests\Feature\Tryout\SoalInputTest.php:304
+    300Γûò         ]);
+    301Γûò 
+    302Γûò         // Refresh sesi and check jumlah_soal increased
+    303Γûò         $this->sesi->refresh();
+  Γ₧£ 304Γûò         $this->assertEquals($initialCount + 1, $this->sesi->jumlah_soal);
+    305Γûò 
+    306Γûò         // Create second soal (essay type - no jawaban needed)
+    307Γûò         $this->post(route('admin.soal.store'), [
+    308Γûò             'sesi_id' => $this->sesi->id,
+
+  1   tests\Feature\Tryout\SoalInputTest.php:304
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\TrΓÇª   
+  Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+
+  at tests\Feature\Tryout\SoalInputTest.php:348
+    344Γûò                 ['konten' => 'Option B', 'is_correct' => false],
+    345Γûò             ],
+    346Γûò         ]);
+    347Γûò 
+  Γ₧£ 348Γûò         $response->assertRedirect();
+    349Γûò         
+    350Γûò         // Get the created soal
+    351Γûò         $soal = Soal::where('konten', 'Logged question?')->first();
+    352Γûò         $this->assertNotNull($soal);
+
+
+  Tests:    38 failed, 47 passed (287 assertions)
+  Duration: 23.89s
+
+
+
+≡ƒôä Report saved to: C:\Users\Maulana yusup\Documents\e-learning\TRYOUT_TEST_REPORT.md
+
+  Status      : Γ¥î 38 TEST GAGAL
+  Total Tests : 85
+  Passed      : 47
+  Duration    : 23.89s
+

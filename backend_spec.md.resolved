@@ -1,0 +1,197 @@
+# UTBK Tryout - BACKEND Specification
+
+---
+
+## TANGGUNG JAWAB BACKEND
+
+| Tanggung Jawab | Alasan |
+|----------------|--------|
+| Kalkulasi skor IRT | Rumus matematika kompleks, harus konsisten |
+| Validasi waktu habis | Mencegah manipulasi client-side |
+| Persist jawaban | Data harus tersimpan di server |
+| Persist marked questions | State antar refresh |
+| Provide pembahasan | Data dari database |
+
+---
+
+## 1. DATABASE MIGRATIONS
+
+### Tabel `materi`
+```php
+Schema::create('materi', function (Blueprint $table) {
+    $table->id();
+    $table->string('kode', 10);     // PU, PK, PM, LBI, LBE, PPU, PBM
+    $table->string('nama');
+    $table->string('kategori');     // TPS
+    $table->integer('durasi_menit');
+    $table->integer('jumlah_soal');
+    $table->timestamps();
+});
+```
+
+### Tambahan kolom [soal](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Models/Sesi.php#22-26)
+```php
+$table->foreignId('materi_id')->nullable()->constrained('materi');
+$table->enum('tingkat_kesulitan', ['mudah', 'sedang', 'sulit'])->default('sedang');
+$table->decimal('irt_a', 5, 3)->default(1.0);  // Discrimination
+$table->decimal('irt_b', 5, 3)->default(0.0);  // Difficulty
+$table->decimal('irt_c', 5, 3)->default(0.25); // Guessing
+$table->text('pembahasan')->nullable();
+```
+
+### Tambahan kolom `tryout_siswa`
+```php
+$table->json('skor_per_materi')->nullable();
+$table->decimal('skor_irt', 6, 2)->nullable();
+$table->decimal('theta', 5, 3)->nullable();
+$table->json('marked_questions')->nullable();
+```
+
+---
+
+## 2. MODELS
+
+### `Materi.php`
+```php
+class Materi extends Model
+{
+    protected $fillable = ['kode', 'nama', 'kategori', 'durasi_menit', 'jumlah_soal'];
+    
+    public function soal() { return $this->hasMany(Soal::class); }
+}
+```
+
+### [Soal.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Models/Soal.php) - Tambahan
+```php
+protected $fillable = [..., 'materi_id', 'tingkat_kesulitan', 'irt_a', 'irt_b', 'irt_c', 'pembahasan'];
+
+public function materi() { return $this->belongsTo(Materi::class); }
+```
+
+### [TryoutSiswa.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Models/TryoutSiswa.php) - Tambahan
+```php
+protected $casts = [
+    'skor_per_materi' => 'array',
+    'marked_questions' => 'array',
+];
+```
+
+---
+
+## 3. IRT SCORING SERVICE
+
+```php
+class IrtScoringService
+{
+    // 3PL Model: P(θ) = c + (1-c) / (1 + e^(-a(θ-b)))
+    
+    public function calculate(TryoutSiswa $tryout): array
+    {
+        $responses = $this->getResponses($tryout);
+        $theta = $this->estimateTheta($responses);
+        $skor = $this->thetaToScale($theta);  // 200-800
+        $perMateri = $this->calculatePerMateri($responses, $theta);
+        
+        return compact('theta', 'skor', 'perMateri');
+    }
+    
+    private function thetaToScale(float $theta): int
+    {
+        // theta: -3 to +3 → scale: 200 to 800
+        return (int) round(500 + ($theta * 100));
+    }
+}
+```
+
+---
+
+## 4. API ENDPOINTS
+
+| Method | Endpoint | Response |
+|--------|----------|----------|
+| GET | `/tryout/{id}` | Soal, jawaban, timer, navigation |
+| POST | `/tryout/{id}/answer` | `{success, saved_at}` |
+| POST | `/tryout/{id}/mark` | `{success, marked_ids}` |
+| POST | `/tryout/{id}/finish` | Redirect to result |
+| GET | `/tryout/{id}/result` | Skor, breakdown, pembahasan |
+
+---
+
+## 5. API RESPONSE CONTRACTS
+
+### GET /tryout/{id}
+```json
+{
+  "tryout_id": 123,
+  "sisa_waktu": 7150,
+  "current_soal": {
+    "id": 1,
+    "nomor": 1,
+    "materi": {"kode": "PU", "nama": "Penalaran Umum"},
+    "konten": "<p>Soal...</p>",
+    "jawaban": [{"id": 1, "label": "A", "konten": "Opsi A"}]
+  },
+  "navigation": [
+    {"nomor": 1, "soal_id": 1, "answered": true, "marked": false}
+  ],
+  "stats": {"answered": 5, "total": 20, "marked": 2}
+}
+```
+
+### POST /tryout/{id}/answer
+```json
+// Request
+{"soal_id": 1, "jawaban_id": 2, "sisa_waktu": 7100}
+
+// Response
+{"success": true, "saved_at": "2026-01-21T08:00:00Z"}
+```
+
+### GET /tryout/{id}/result
+```json
+{
+  "skor_irt": 650,
+  "status": "selesai",
+  "skor_per_materi": [
+    {"kode": "PU", "nama": "Penalaran Umum", "skor": 680, "benar": 12, "total": 15}
+  ],
+  "pembahasan": [
+    {
+      "nomor": 1,
+      "soal": "<p>Soal...</p>",
+      "jawaban_siswa": "B",
+      "jawaban_benar": "C",
+      "is_correct": false,
+      "pembahasan": "<p>Penjelasan...</p>"
+    }
+  ]
+}
+```
+
+---
+
+## 6. STATE YANG DIKELOLA
+
+| State | Storage | Deskripsi |
+|-------|---------|-----------|
+| `sisa_waktu` | DB | Source of truth |
+| `jawaban_siswa` | DB [pengumpulan](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Models/TryoutSiswa.php#39-43) | Setiap jawaban |
+| `marked_questions` | DB JSON | Array soal_id |
+| `status` | DB enum | selesai/timeout/diskualifikasi |
+| `skor_irt` | DB | Hasil kalkulasi |
+| `skor_per_materi` | DB JSON | Breakdown per materi |
+
+---
+
+## 7. ROUTES
+
+```php
+// Student
+Route::post('/tryout/{tryoutSiswa}/mark', [TryoutController::class, 'markQuestion']);
+
+// Admin
+Route::get('/admin/soal/bulk-create', [SoalController::class, 'bulkCreate']);
+Route::post('/admin/soal/bulk-store', [SoalController::class, 'bulkStore']);
+Route::get('/admin/tryout/generate', [TryoutGeneratorController::class, 'create']);
+Route::post('/admin/tryout/generate', [TryoutGeneratorController::class, 'store']);
+```

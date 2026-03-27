@@ -1,0 +1,11 @@
+            "Networks": {}
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:ec01cc41aab0210384fec788852e19a4bafbfaa25f552884f36f859f90b99bc3",
+            "size": 5807,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }

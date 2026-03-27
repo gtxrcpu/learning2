@@ -1,0 +1,272 @@
+════════════════════════════════════════
+ E-Learning App - FrankenPHP + Octane
+════════════════════════════════════════
+[1/5] Menunggu koneksi database...
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (0/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (1/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (2/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (3/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (4/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (5/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (6/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (7/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (8/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (9/30)
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (10/30)
+════════════════════════════════════════
+ E-Learning App - FrankenPHP + Octane
+════════════════════════════════════════
+[1/5] Menunggu koneksi database...
+
+In Connection.php line 838:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+  ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+  tatus where variable_name = 'threads_connected')                             
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+  ed: Try again                                                                
+                                                                               
+
+In Connector.php line 66:
+                                                                               
+  PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+   Try again                                                                   
+                                                                               
+
+      Database belum siap, tunggu 3 detik... (0/30)

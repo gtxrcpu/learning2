@@ -1,0 +1,7 @@
+CONTAINER ID   IMAGE                COMMAND                  CREATED              STATUS                        PORTS                                                             NAMES
+8a61bd138228   wa-app               "php artisan octane:…"   About a minute ago   Up About a minute (healthy)   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp                       wa-app-1
+8cdc925e2c35   redis:7-alpine       "docker-entrypoint.s…"   58 minutes ago       Up 58 minutes                 6379/tcp                                                          wa-redis-1
+2db60b14ac47   postgres:16-alpine   "docker-entrypoint.s…"   58 minutes ago       Up 58 minutes                 5432/tcp                                                          wa-postgres-1
+157dc9ae4bc7   minio/minio:latest   "/usr/bin/docker-ent…"   58 minutes ago       Up 58 minutes                 0.0.0.0:9000-9001->9000-9001/tcp, [::]:9000-9001->9000-9001/tcp   wa-minio-1
+2bc8efd52e7c   e-learning-app       "/entrypoint.sh"         2 hours ago          Up 5 minutes (unhealthy)      8000/tcp                                                          elearning_app
+3c34ced29873   mysql:8.4            "docker-entrypoint.s…"   2 hours ago          Up 2 hours (healthy)          0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp                       elearning_mysql

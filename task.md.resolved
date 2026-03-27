@@ -1,0 +1,56 @@
+# Task: UTBK Tryout dengan IRT Scoring
+
+---
+
+## BACKEND TASKS (SKIPPED - Not needed)
+
+### 1. Database Setup
+- [ ] ~~Create migration `materi` table~~
+- [ ] ~~Create migration add IRT columns to [soal](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Models/Sesi.php#22-26)~~
+- [ ] ~~Create migration add scores to `tryout_siswa`~~
+- [ ] ~~Run migrations~~
+- [ ] ~~Create `MateriSeeder` (7 materi UTBK)~~
+
+### 2-7. Other Backend Tasks
+- [ ] ~~Models, Services, Controllers, Routes~~ (Backend not needed)
+
+---
+
+## FRONTEND TASKS (IN PROGRESS)
+
+### 8. Timer & Autosave
+- [x] Implement timer countdown logic
+- [x] Implement 30-second sync
+- [x] Implement autosave with debounce
+- [x] Add saving/saved indicator
+
+### 9. Mark Question Feature
+- [x] Add "Tandai Ragu" button
+- [x] Implement toggle logic
+- [x] Update navigation colors (yellow)
+
+### 10. Exam Page ([tryout/show.blade.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/resources/views/tryout/show.blade.php))
+- [x] Add materi name in header (TODO: need backend materi data)
+- [x] Style navigation grid (4 colors)
+- [x] Add autosave indicator
+
+### 11. Result Page ([tryout/result.blade.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/resources/views/tryout/result.blade.php))
+- [x] Display IRT score (200-800) - Placeholder label added
+- [x] Add per-materi progress bars - 3 sample materis with purple gradient bars
+- [ ] Add radar chart - Skipped (requires Chart.js radar config)
+- [ ] Add pembahasan accordion - Already exists in current view
+
+### 12. Cover Page ([tryout/cover.blade.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/resources/views/tryout/cover.blade.php))
+- [ ] Show materi list
+- [ ] Show total duration
+- [ ] Show question count per materi
+
+### 13. Admin Views
+- [ ] Update `soal/create.blade.php`
+- [ ] Create `soal/bulk-create.blade.php`
+- [ ] Create `tryout/generate.blade.php`
+
+---
+
+## STATUS
+[/] Frontend implementation in progress

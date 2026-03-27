@@ -1,0 +1,26 @@
+elearning_app  | ════════════════════════════════════════
+elearning_app  |  E-Learning App - FrankenPHP + Octane
+elearning_app  | ════════════════════════════════════════
+elearning_app  | [1/5] Menunggu koneksi database...
+elearning_app  | 
+elearning_app  | In Connection.php line 838:
+elearning_app  |                                                                                
+elearning_app  |   SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+elearning_app  |   ed: Try again (Connection: mysql, Host: mysql, Port: 3306, Database: learni  
+elearning_app  |   ng, SQL: select variable_value as `Value` from performance_schema.session_s  
+elearning_app  |   tatus where variable_name = 'threads_connected')                             
+elearning_app  |                                                                                
+elearning_app  | 
+elearning_app  | In Connector.php line 66:
+elearning_app  |                                                                                
+elearning_app  |   SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for mysql fail  
+elearning_app  |   ed: Try again                                                                
+elearning_app  |                                                                                
+elearning_app  | 
+elearning_app  | In Connector.php line 66:
+elearning_app  |                                                                                
+elearning_app  |   PDO::__construct(): php_network_getaddresses: getaddrinfo for mysql failed:  
+elearning_app  |    Try again                                                                   
+elearning_app  |                                                                                
+elearning_app  | 
+elearning_app  |       Database belum siap, tunggu 3 detik... (0/30)

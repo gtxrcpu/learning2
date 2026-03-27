@@ -1,0 +1,364 @@
+[
+    {
+        "Id": "68746ecb2f5348af9f514563b3c68cbc728d6be5f1e7196611658dea620d4eaf",
+        "Created": "2026-03-17T22:28:45.535110154Z",
+        "Path": "/entrypoint.sh",
+        "Args": [],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 121986,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-03-17T22:29:06.955945886Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "unhealthy",
+                "FailingStreak": 3,
+                "Log": [
+                    {
+                        "Start": "2026-03-17T22:29:38.280208538Z",
+                        "End": "2026-03-17T22:29:38.414497016Z",
+                        "ExitCode": 1,
+                        "Output": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (7) Failed to connect to localhost port 2019 after 0 ms: Couldn't connect to server\n"
+                    },
+                    {
+                        "Start": "2026-03-17T22:30:09.585805155Z",
+                        "End": "2026-03-17T22:30:09.724428318Z",
+                        "ExitCode": 1,
+                        "Output": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (7) Failed to connect to localhost port 2019 after 0 ms: Couldn't connect to server\n"
+                    },
+                    {
+                        "Start": "2026-03-17T22:30:40.833122435Z",
+                        "End": "2026-03-17T22:30:40.913824809Z",
+                        "ExitCode": 1,
+                        "Output": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (7) Failed to connect to localhost port 2019 after 0 ms: Couldn't connect to server\n"
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:53db72062494353a2f766a215f23f5fa43b569d8a6b0481508e73dd56ef332ca",
+        "ResolvConfPath": "/var/lib/docker/containers/68746ecb2f5348af9f514563b3c68cbc728d6be5f1e7196611658dea620d4eaf/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/68746ecb2f5348af9f514563b3c68cbc728d6be5f1e7196611658dea620d4eaf/hostname",
+        "HostsPath": "/var/lib/docker/containers/68746ecb2f5348af9f514563b3c68cbc728d6be5f1e7196611658dea620d4eaf/hosts",
+        "LogPath": "/var/lib/docker/containers/68746ecb2f5348af9f514563b3c68cbc728d6be5f1e7196611658dea620d4eaf/68746ecb2f5348af9f514563b3c68cbc728d6be5f1e7196611658dea620d4eaf-json.log",
+        "Name": "/elearning_app",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/ramadhan/e-learning:/app:rw",
+                "e-learning_app_storage:/app/storage/app:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "e-learning_elearning_net",
+            "PortBindings": {
+                "8000/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "8000"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "Mounts": [
+                {
+                    "Type": "volume",
+                    "Source": "8ea0b32223ebb15f4f7f1f91143392103edb4341795158f9640d47b11e7933a9",
+                    "Target": "/app/node_modules"
+                },
+                {
+                    "Type": "volume",
+                    "Source": "bfebab275f43ca1e26337830aa8d076529575729ff827e979fb5d860ceed027e",
+                    "Target": "/app/public/build"
+                },
+                {
+                    "Type": "volume",
+                    "Source": "28302ea6c6cceeb0c7cb287efbada9b3de10f0362ece0801ea5948971ca5e097",
+                    "Target": "/app/vendor"
+                }
+            ],
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": null,
+            "Name": ""
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "28302ea6c6cceeb0c7cb287efbada9b3de10f0362ece0801ea5948971ca5e097",
+                "Source": "/var/lib/docker/volumes/28302ea6c6cceeb0c7cb287efbada9b3de10f0362ece0801ea5948971ca5e097/_data",
+                "Destination": "/app/vendor",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/ramadhan/e-learning",
+                "Destination": "/app",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "volume",
+                "Name": "e-learning_app_storage",
+                "Source": "/var/lib/docker/volumes/e-learning_app_storage/_data",
+                "Destination": "/app/storage/app",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "8ea0b32223ebb15f4f7f1f91143392103edb4341795158f9640d47b11e7933a9",
+                "Source": "/var/lib/docker/volumes/8ea0b32223ebb15f4f7f1f91143392103edb4341795158f9640d47b11e7933a9/_data",
+                "Destination": "/app/node_modules",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "bfebab275f43ca1e26337830aa8d076529575729ff827e979fb5d860ceed027e",
+                "Source": "/var/lib/docker/volumes/bfebab275f43ca1e26337830aa8d076529575729ff827e979fb5d860ceed027e/_data",
+                "Destination": "/app/public/build",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "68746ecb2f53",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "2019/tcp": {},
+                "443/tcp": {},
+                "443/udp": {},
+                "80/tcp": {},
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "DB_DATABASE=learning",
+                "QUEUE_CONNECTION=database",
+                "DB_USERNAME=laravel",
+                "SESSION_DRIVER=file",
+                "APP_FAKER_LOCALE=en_US",
+                "APP_KEY=base64:vPIYtLOEvaY2Lty6QTB9QKS+1eJDVZXFba+zDD9NbWY=",
+                "DB_PORT=3306",
+                "APP_DEBUG=true",
+                "MAIL_MAILER=log",
+                "MAIL_FROM_NAME=E-Learning",
+                "DB_PASSWORD=secret",
+                "APP_URL=http://localhost:8000",
+                "MAIL_FROM_ADDRESS=hello@e-learning.local",
+                "FILESYSTEM_DISK=local",
+                "APP_NAME=E-Learning",
+                "JWT_SECRET=0NonejW20SJQR60syt04WLsEM3vuwOnMXprunqQ60B6TzSmM4XtXBkGWuL0iaSLS",
+                "LOG_LEVEL=debug",
+                "CACHE_STORE=file",
+                "LOG_CHANNEL=stack",
+                "OCTANE_MAX_REQUESTS=500",
+                "SESSION_LIFETIME=120",
+                "LOG_STACK=stderr",
+                "APP_LOCALE=en",
+                "DB_HOST=elearning_mysql",
+                "OCTANE_WORKERS=4",
+                "APP_FALLBACK_LOCALE=en",
+                "DB_CONNECTION=mysql",
+                "APP_ENV=local",
+                "OCTANE_SERVER=frankenphp",
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "PHPIZE_DEPS=autoconf \t\tdpkg-dev dpkg \t\tfile \t\tg++ \t\tgcc \t\tlibc-dev \t\tmake \t\tpkgconf \t\tre2c",
+                "PHP_INI_DIR=/usr/local/etc/php",
+                "PHP_CFLAGS=-fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64",
+                "PHP_CPPFLAGS=-fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64",
+                "PHP_LDFLAGS=-Wl,-O1 -pie",
+                "GPG_KEYS=1198C0117593497A5EC5C199286AF1F9897469DC C28D937575603EB4ABB725861C0779DC5C0A9DE4 AFD8691FDAEDF03BDF6E460563F15A9B715376CA",
+                "PHP_VERSION=8.3.7",
+                "PHP_URL=https://www.php.net/distributions/php-8.3.7.tar.xz",
+                "PHP_ASC_URL=https://www.php.net/distributions/php-8.3.7.tar.xz.asc",
+                "PHP_SHA256=d53433c1ca6b2c8741afa7c524272e6806c1e895e5912a058494fea89988570a",
+                "XDG_CONFIG_HOME=/config",
+                "XDG_DATA_HOME=/data",
+                "GODEBUG=cgocheck=0"
+            ],
+            "Cmd": null,
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "curl -f http://localhost:2019/metrics || exit 1"
+                ]
+            },
+            "Image": "e-learning-app",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": [
+                "/entrypoint.sh"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "b01cff93cf7bd4a23d708274ca72ff1e3a1a39e868ea51ef01d3483dd27eb738",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "mysql:service_healthy:false",
+                "com.docker.compose.image": "sha256:53db72062494353a2f766a215f23f5fa43b569d8a6b0481508e73dd56ef332ca",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "e-learning",
+                "com.docker.compose.project.config_files": "/home/ramadhan/e-learning/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/ramadhan/e-learning",
+                "com.docker.compose.replace": "elearning_app",
+                "com.docker.compose.service": "app",
+                "com.docker.compose.version": "2.40.3",
+                "desktop.docker.io/wsl-distro": "Ubuntu",
+                "org.opencontainers.image.created": "2024-05-13T13:38:18Z",
+                "org.opencontainers.image.description": "The modern PHP app server",
+                "org.opencontainers.image.licenses": "MIT",
+                "org.opencontainers.image.revision": "469070ce8573fc2cd9453d2559d8b5d9d0fa93fb",
+                "org.opencontainers.image.source": "https://github.com/dunglas/frankenphp",
+                "org.opencontainers.image.title": "FrankenPHP",
+                "org.opencontainers.image.url": "https://frankenphp.dev",
+                "org.opencontainers.image.vendor": "Kévin Dunglas",
+                "org.opencontainers.image.version": "v1.1.5"
+            },
+            "StopTimeout": 1
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "3d90d1a291ad3d08b46abda0260207393d34d6e45c14bef23c472e331272f875",
+            "SandboxKey": "/var/run/docker/netns/3d90d1a291ad",
+            "Ports": {
+                "8000/tcp": []
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {}
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:ec01cc41aab0210384fec788852e19a4bafbfaa25f552884f36f859f90b99bc3",
+            "size": 5807,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

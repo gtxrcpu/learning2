@@ -1,0 +1,4 @@
+════════════════════════════════════════
+ E-Learning App - FrankenPHP + Octane
+════════════════════════════════════════
+[1/5] Menunggu koneksi database...

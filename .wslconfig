@@ -1,0 +1,21 @@
+[wsl2]
+# ── Resource Allocation ──────────────────────
+# Sesuaikan dengan spec PC anda
+# (disarankan: memory = setengah dari total RAM)
+memory=4GB
+processors=4
+swap=2GB
+swapFile=C:\\Temp\\wsl-swap.vhdx
+
+# ── Performa ─────────────────────────────────
+localhostForwarding=true
+kernelCommandLine=transparent_hugepage=always
+
+[experimental]
+# Kembalikan memory yang tidak terpakai ke Windows secara bertahap
+autoMemoryReclaim=gradual
+
+# Networking lebih cepat (WSL2 share IP dengan Windows)
+networkingMode=mirrored
+dnsTunneling=true
+firewall=false

@@ -1,0 +1,342 @@
+[
+    {
+        "Id": "d1e40b02bc84932405e63d3e8add0b93820ae185a3e63e2e44ad34de9034d8e7",
+        "Created": "2026-03-17T22:05:35.479333912Z",
+        "Path": "docker-entrypoint.sh",
+        "Args": [
+            "mysqld"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 116577,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-03-17T22:05:47.804710931Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-03-17T22:07:16.238710851Z",
+                        "End": "2026-03-17T22:07:16.291422004Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    },
+                    {
+                        "Start": "2026-03-17T22:07:27.339946692Z",
+                        "End": "2026-03-17T22:07:27.425975075Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    },
+                    {
+                        "Start": "2026-03-17T22:07:37.426539614Z",
+                        "End": "2026-03-17T22:07:37.50721673Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    },
+                    {
+                        "Start": "2026-03-17T22:07:47.507728715Z",
+                        "End": "2026-03-17T22:07:47.638961924Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    },
+                    {
+                        "Start": "2026-03-17T22:07:58.758165245Z",
+                        "End": "2026-03-17T22:07:58.839117816Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:90544b3775490579867a30988d48f0215fc3b88d78d8d62b2c0d96ee9226a2b7",
+        "ResolvConfPath": "/var/lib/docker/containers/d1e40b02bc84932405e63d3e8add0b93820ae185a3e63e2e44ad34de9034d8e7/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/d1e40b02bc84932405e63d3e8add0b93820ae185a3e63e2e44ad34de9034d8e7/hostname",
+        "HostsPath": "/var/lib/docker/containers/d1e40b02bc84932405e63d3e8add0b93820ae185a3e63e2e44ad34de9034d8e7/hosts",
+        "LogPath": "/var/lib/docker/containers/d1e40b02bc84932405e63d3e8add0b93820ae185a3e63e2e44ad34de9034d8e7/d1e40b02bc84932405e63d3e8add0b93820ae185a3e63e2e44ad34de9034d8e7-json.log",
+        "Name": "/elearning_mysql",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "e-learning_mysql_data:/var/lib/mysql:rw",
+                "/run/desktop/mnt/host/wsl/docker-desktop-bind-mounts/Ubuntu/195ae49513a05bbf0e5f43d26f0e099f29d356ab40b56a8661f3aa596b3aaf12:/docker-entrypoint-initdb.d/01-schema.sql:ro"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "e-learning_elearning_net",
+            "PortBindings": {
+                "3306/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "3306"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": null,
+            "Name": ""
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "e-learning_mysql_data",
+                "Source": "/var/lib/docker/volumes/e-learning_mysql_data/_data",
+                "Destination": "/var/lib/mysql",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/run/desktop/mnt/host/wsl/docker-desktop-bind-mounts/Ubuntu/195ae49513a05bbf0e5f43d26f0e099f29d356ab40b56a8661f3aa596b3aaf12",
+                "Destination": "/docker-entrypoint-initdb.d/01-schema.sql",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "d1e40b02bc84",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "3306/tcp": {},
+                "33060/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "MYSQL_DATABASE=learning",
+                "MYSQL_USER=laravel",
+                "MYSQL_PASSWORD=secret",
+                "MYSQL_ALLOW_EMPTY_PASSWORD=no",
+                "MYSQL_ROOT_PASSWORD=root_secret",
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GOSU_VERSION=1.19",
+                "MYSQL_MAJOR=8.4",
+                "MYSQL_VERSION=8.4.7-1.el9",
+                "MYSQL_SHELL_VERSION=8.4.7-1.el9"
+            ],
+            "Cmd": [
+                "mysqld"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "mysqladmin",
+                    "ping",
+                    "-h",
+                    "localhost",
+                    "-ularavel",
+                    "-psecret"
+                ],
+                "Interval": 10000000000,
+                "Timeout": 5000000000,
+                "StartPeriod": 30000000000,
+                "Retries": 10
+            },
+            "Image": "mysql:8.4",
+            "Volumes": {
+                "/var/lib/mysql": {}
+            },
+            "WorkingDir": "/",
+            "Entrypoint": [
+                "docker-entrypoint.sh"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "2225ad348ad1244689bc5a7289fee3e13dadcfcbf2b51b914686a5a4d19a3665",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:90544b3775490579867a30988d48f0215fc3b88d78d8d62b2c0d96ee9226a2b7",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "e-learning",
+                "com.docker.compose.project.config_files": "/home/ramadhan/e-learning/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/ramadhan/e-learning",
+                "com.docker.compose.service": "mysql",
+                "com.docker.compose.version": "2.40.3",
+                "desktop.docker.io/wsl-distro": "Ubuntu"
+            },
+            "StopTimeout": 1
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "824ad0380e5fe38dcc29c66997d11cf4b1f5c356f730c7497a59843b9145b2f9",
+            "SandboxKey": "/var/run/docker/netns/824ad0380e5f",
+            "Ports": {
+                "3306/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "3306"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "3306"
+                    }
+                ]
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "e-learning_elearning_net": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "elearning_mysql",
+                        "mysql"
+                    ],
+                    "MacAddress": "ba:e4:5b:5e:a0:69",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "6751d31f0d8cd5a2ed45af02c3cb5cbc1ee132247d41af04d15b89be7b812da0",
+                    "EndpointID": "f8ab5ae09a03d371c8528aba30c2250d8759ed429121b1521d02fecdc3d79440",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.2",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "elearning_mysql",
+                        "mysql",
+                        "d1e40b02bc84"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:615302383ec847282233669b4c18396aa075b1279ff7729af0dcd99784361659",
+            "size": 2856,
+            "annotations": {
+                "com.docker.official-images.bashbrew.arch": "amd64",
+                "org.opencontainers.image.base.digest": "sha256:1360dae3b59e9459866f6b8b0b092474927351378f8ba869e0c1cdaaf5bfd140",
+                "org.opencontainers.image.base.name": "oraclelinux:9-slim",
+                "org.opencontainers.image.created": "2026-01-06T18:34:37Z",
+                "org.opencontainers.image.revision": "ddb031e406121b1a298563775d521c044452a508",
+                "org.opencontainers.image.source": "https://github.com/docker-library/mysql.git#ddb031e406121b1a298563775d521c044452a508:8.4",
+                "org.opencontainers.image.url": "https://hub.docker.com/_/mysql",
+                "org.opencontainers.image.version": "8.4.7"
+            },
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

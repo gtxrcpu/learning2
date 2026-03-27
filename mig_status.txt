@@ -1,0 +1,26 @@
+﻿
+  Migration name  Batch / Status  
+  0001_01_01_000000_5_create_institusi_table  [1] Ran  
+  0001_01_01_000000_create_users_table  [1] Ran  
+  0001_01_01_000001_create_cache_table  [1] Ran  
+  0001_01_01_000002_create_jobs_table  [1] Ran  
+  2026_01_14_101136_create_tugas_table  [1] Ran  
+  2026_01_14_101159_create_sesi_table  [1] Ran  
+  2026_01_14_101200_5_create_tryout_siswa_table  [1] Ran  
+  2026_01_14_101200_create_soal_table  [1] Ran  
+  2026_01_14_101201_create_jawaban_table  [1] Ran  
+  2026_01_14_101201_create_pengumpulan_table  [1] Ran  
+  2026_01_18_013727_add_cover_image_to_tugas_table  [1] Ran  
+  2026_01_18_021831_add_image_path_to_jawaban_table  [1] Ran  
+  2026_01_18_022438_add_image_path_to_soal_table  [1] Ran  
+  2026_01_18_024445_add_answer_type_to_soal_table  [1] Ran  
+  2026_01_18_085102_modify_tryout_siswa_status_enum  [1] Ran  
+  2026_01_21_051859_add_session_security_to_tryout_siswa  [1] Ran  
+  2026_02_02_000001_add_state_and_indexes_to_tryout_tables  [1] Ran  
+  2026_02_03_120000_create_battle_tables  [1] Ran  
+  2026_02_06_000001_create_student_grades_table  [1] Ran  
+  2026_02_06_000002_create_student_attendance_table  [1] Ran  
+  2026_02_06_000003_create_notifications_table  [1] Ran  
+  2026_02_06_000004_create_activity_logs_table  [1] Ran  
+  2026_02_06_000005_add_last_login_to_users_table  [1] Ran  
+

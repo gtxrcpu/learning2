@@ -1,0 +1,31 @@
+soalTable=soal | sesiTable=sesi | tryoutTable=tryout_siswa
+
+=== JAWABAN WITH PEMBAHASAN: 4 rows ===
+id=406 soal_id=4 is_correct=1 pem=<p>vyyfvyvyv</p>
+id=407 soal_id=4 is_correct=0 pem=<p>jbbjbjbjb</p>
+id=408 soal_id=4 is_correct=0 pem=<p>bb</p>
+id=409 soal_id=4 is_correct=0 pem=<p>v</p>
+
+=== soal WITH GLOBAL PEMBAHASAN: 1 ===
+soal.id=3 tipe=pilihan_ganda pem=<p>bahasa</p>
+
+=== LATEST tryout_siswa ===
+id=2 user_id=4 tugas_id=9
+id=1 user_id=4 tugas_id=5
+
+=== SOAL for tugas_id=9 ===
+soal.id=21 urutan=1 tipe=pilihan_ganda total_jaw=4 jaw_with_pem=0
+soal.id=22 urutan=2 tipe=pilihan_ganda total_jaw=4 jaw_with_pem=0
+soal.id=23 urutan=3 tipe=pilihan_ganda total_jaw=3 jaw_with_pem=0
+soal.id=24 urutan=4 tipe=pilihan_ganda total_jaw=3 jaw_with_pem=0
+soal.id=25 urutan=5 tipe=pilihan_ganda total_jaw=2 jaw_with_pem=0
+soal.id=26 urutan=6 tipe=pilihan_ganda total_jaw=4 jaw_with_pem=0
+soal.id=27 urutan=7 tipe=pilihan_ganda total_jaw=2 jaw_with_pem=0
+soal.id=28 urutan=8 tipe=essay total_jaw=0 jaw_with_pem=0
+soal.id=29 urutan=9 tipe=pilihan_ganda total_jaw=3 jaw_with_pem=0
+soal.id=30 urutan=10 tipe=pilihan_ganda total_jaw=5 jaw_with_pem=0
+soal.id=31 urutan=11 tipe=pilihan_ganda total_jaw=5 jaw_with_pem=0
+soal.id=32 urutan=12 tipe=pilihan_ganda total_jaw=5 jaw_with_pem=0
+soal.id=33 urutan=13 tipe=pilihan_ganda total_jaw=5 jaw_with_pem=0
+soal.id=34 urutan=14 tipe=pilihan_ganda total_jaw=5 jaw_with_pem=0
+soal.id=35 urutan=15 tipe=pilihan_ganda total_jaw=5 jaw_with_pem=0

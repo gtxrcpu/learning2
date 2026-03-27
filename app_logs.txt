@@ -1,0 +1,4 @@
+elearning_app  | ════════════════════════════════════════
+elearning_app  |  E-Learning App - FrankenPHP + Octane
+elearning_app  | ════════════════════════════════════════
+elearning_app  | [1/5] Menunggu koneksi database...

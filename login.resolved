@@ -1,0 +1,193 @@
+# Authentication System Overhaul — Implementation Plan
+
+Complete overhaul of the e-learning authentication system: remove Facebook, add Google OAuth 2.0, harden security (rate limiting, account locking, XSS/CSRF headers), redesign login & registration pages with premium UI.
+
+## User Review Required
+
+> [!IMPORTANT]
+> **Google OAuth Credentials Required**: You'll need to create a project in [Google Cloud Console](https://console.cloud.google.com/), enable the "Google+ API" / "People API", and create OAuth 2.0 credentials. The redirect URI will be `{APP_URL}/auth/google/callback`. I'll add the env vars as placeholders — you'll fill them in with your actual credentials.
+
+> [!WARNING]
+> **Database Migration**: This plan adds new columns to the `users` table (`google_id`, `avatar`, `provider`, `failed_login_attempts`, `locked_until`, `password_changed_at`). You'll need to run `php artisan migrate` after implementation.
+
+> [!IMPORTANT]
+> **Dual Auth Controller Consolidation**: Currently [web.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/routes/web.php) uses `Auth\AuthController` while [auth.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/routes/auth.php) uses `Auth\AuthenticatedSessionController` (Breeze). I will consolidate everything into `Auth\AuthController` and update [auth.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/routes/auth.php) to use it, removing the Breeze session controller from active routing.
+
+---
+
+## Proposed Changes
+
+### Database Layer
+
+#### [NEW] [2026_02_19_000001_add_auth_fields_to_users_table.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/database/migrations/2026_02_19_000001_add_auth_fields_to_users_table.php)
+Adds columns to `users` table:
+- `google_id` — nullable, for Google OAuth mapping
+- `avatar` — nullable, profile picture URL from Google
+- `provider` — enum(`local`, `google`), default `local`
+- `failed_login_attempts` — int, default 0
+- `locked_until` — nullable timestamp, account lock expiry
+- `password_changed_at` — nullable timestamp, password age tracking
+
+---
+
+### Configuration
+
+#### [MODIFY] [services.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/config/services.php)
+Add Google OAuth 2.0 service config:
+```php
+'google' => [
+    'client_id'     => env('GOOGLE_CLIENT_ID'),
+    'client_secret' => env('GOOGLE_CLIENT_SECRET'),
+    'redirect'      => env('GOOGLE_REDIRECT_URI'),
+],
+```
+
+#### [NEW] [security.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/config/security.php)
+Environment-aware security config:
+- `max_login_attempts` (5 for prod, 10 for dev)
+- `lockout_duration` (30 min prod, 5 min dev)
+- `password_expiry_days` (90 for prod, null for dev)
+- `force_https` (true for prod/staging, false for dev)
+- `rate_limit_per_minute` (5 for prod, 30 for dev)
+
+#### [MODIFY] [.env.example](file:///c:/Users/Maulana%20yusup/Documents/e-learning/.env.example)
+Add new environment variables:
+```env
+# Google OAuth 2.0
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+GOOGLE_REDIRECT_URI="${APP_URL}/auth/google/callback"
+
+# Security
+LOGIN_MAX_ATTEMPTS=5
+LOGIN_LOCKOUT_MINUTES=30
+PASSWORD_EXPIRY_DAYS=90
+FORCE_HTTPS=false
+LOGIN_RATE_LIMIT=5
+```
+
+---
+
+### Model Layer
+
+#### [MODIFY] [User.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Models/User.php)
+- Add new fields to `$fillable`: `google_id`, `avatar`, `provider`, `failed_login_attempts`, `locked_until`, `password_changed_at`
+- Add `$casts` for `locked_until` and `password_changed_at` as `datetime`
+- Add methods: `isLocked()`, `incrementFailedAttempts()`, `resetFailedAttempts()`, `lockAccount()`, `isPasswordExpired()`, `isEmailVerified()`
+
+---
+
+### Middleware
+
+#### [NEW] [SecurityHeadersMiddleware.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Http/Middleware/SecurityHeadersMiddleware.php)
+Adds security headers to all responses:
+- `X-Content-Type-Options: nosniff`
+- `X-Frame-Options: DENY`
+- `X-XSS-Protection: 1; mode=block`
+- `Referrer-Policy: strict-origin-when-cross-origin`
+- `Strict-Transport-Security` (when HTTPS forced)
+- Conditionally redirects HTTP → HTTPS in production
+
+#### [MODIFY] [app.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/bootstrap/app.php)
+- Register `SecurityHeadersMiddleware` globally
+- Register API route file for API routes
+- Add `throttle` alias
+
+---
+
+### Controllers
+
+#### [MODIFY] [AuthController.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Http/Controllers/Auth/AuthController.php)
+Complete rewrite of [login()](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Http/Controllers/Auth/AuthController.php#25-72) method:
+1. Strict validation with custom rules (email format, password min length)
+2. Check account locked status → return specific error
+3. Check email verified → return specific error  
+4. Rate limiting per IP + email combination
+5. On failed login → increment `failed_login_attempts`, lock if threshold reached
+6. On success → reset failed attempts, update `last_login`, regenerate session
+7. Check password expiry → redirect to password change if expired
+
+Enhance [register()](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Http/Controllers/Auth/AuthController.php#85-110):
+- Stricter validation (password complexity, name sanitization)
+- Auto-send email verification
+- XSS sanitization on input
+
+#### [NEW] [GoogleAuthController.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Http/Controllers/Auth/GoogleAuthController.php)
+- `redirect()` — generates Google OAuth URL and redirects
+- `callback()` — handles Google callback, validates token, creates/updates user, logs in
+- Maps Google profile data (name, email, avatar, google_id)
+- Handles existing email conflict (link accounts)
+
+---
+
+### Routes
+
+#### [MODIFY] [web.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/routes/web.php)
+Add Google OAuth routes:
+```php
+Route::get('/auth/google', [GoogleAuthController::class, 'redirect'])->name('auth.google');
+Route::get('/auth/google/callback', [GoogleAuthController::class, 'callback'])->name('auth.google.callback');
+```
+
+#### [MODIFY] [auth.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/routes/auth.php)
+Update to use consolidated `Auth\AuthController` instead of Breeze controllers.
+
+---
+
+### Views
+
+#### [MODIFY] [login.blade.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/resources/views/auth/login.blade.php)
+Complete redesign:
+- **Remove**: Facebook button, `btn-facebook` CSS
+- **Add**: Full-width Google OAuth button with official Google branding
+- **UI**: Premium split-layout (visual side + form), glassmorphism card, Inter/Plus Jakarta Sans fonts, smooth micro-animations, gradient accents, password visibility toggle, remember me checkbox
+- **Security**: CSRF token, `novalidate` off (HTML5 validation + server-side), proper input sanitization display
+- **Edge cases**: Display specific error messages for locked account, unverified email, password expired, rate limited
+
+#### [MODIFY] [register.blade.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/resources/views/auth/register.blade.php)
+Redesign to match login page aesthetic:
+- Split-layout consistent with login
+- Google sign-up button
+- Password strength indicator
+- Real-time validation feedback
+- Terms of service checkbox
+- Remove visual-side (already has it, will keep and update styling consistent with login)
+
+---
+
+### Services
+
+#### [NEW] [GoogleOAuthService.php](file:///c:/Users/Maulana%20yusup/Documents/e-learning/app/Services/GoogleOAuthService.php)
+Encapsulates Google OAuth logic:
+- `getAuthUrl()` — builds Google OAuth authorization URL with PKCE
+- `exchangeCodeForTokens($code)` — exchanges auth code for access/ID tokens
+- `validateAndGetUser($idToken)` — validates Google ID token, returns user info
+- Uses `Http` client (no Socialite dependency needed, keeps it lean)
+
+---
+
+## Verification Plan
+
+### Automated Tests
+
+No existing auth tests found in `tests/Feature/` or `tests/Unit/` (only default stubs). I will not write new PHPUnit tests as the verification will be done manually and via browser testing.
+
+### Browser Testing
+
+1. **Login page loads correctly**: Navigate to `/login`, verify form renders, no Facebook button, Google button visible
+2. **Login with valid credentials**: Submit email/password, verify redirect to correct dashboard
+3. **Login with invalid credentials**: Submit wrong password, verify error message displays
+4. **Rate limiting**: Submit 5+ wrong passwords rapidly, verify account lock message
+5. **Google OAuth button**: Click "Continue with Google", verify redirect to Google (will fail without real credentials, but redirect is testable)
+6. **Registration page**: Navigate to `/register`, verify form renders with premium design
+7. **Register new user**: Fill form, submit, verify redirect
+
+### Manual Verification (User)
+
+> [!NOTE]
+> After implementation, please:
+> 1. Run `php artisan migrate` to apply new migration
+> 2. Visit `/login` and verify the UI looks premium and there is NO Facebook button
+> 3. Test login with your existing credentials
+> 4. Set up Google OAuth credentials in `.env` and test the Google login flow end-to-end
+> 5. Visit `/register` and verify the redesigned UI

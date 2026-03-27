@@ -1,0 +1,88 @@
+services:
+  # ─────────────────────────────────────────────
+  # Laravel App (FrankenPHP + Octane)
+  # ─────────────────────────────────────────────
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: app
+    container_name: elearning_app
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.docker
+    volumes:
+      # Mount source code (untuk development live-reload)
+      - .:/app
+      # Abaikan vendor & build dari Windows (gunakan yang ada di container)
+      - /app/vendor
+      - /app/public/build
+      - /app/node_modules
+      # Persist storage
+      - app_storage:/app/storage/app
+    networks:
+      - elearning_net
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  # ─────────────────────────────────────────────
+  # MySQL 8.4 Database
+  # ─────────────────────────────────────────────
+  mysql:
+    image: mysql:8.4
+    container_name: elearning_mysql
+    restart: unless-stopped
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root_secret
+      MYSQL_DATABASE: learning
+      MYSQL_USER: laravel
+      MYSQL_PASSWORD: secret
+      MYSQL_ALLOW_EMPTY_PASSWORD: "no"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      # Auto-import SQL saat container pertama kali dibuat
+      - ./e-learning.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    networks:
+      - elearning_net
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "--user=laravel", "--password=secret", "--connect-timeout=3"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 60s
+
+  # ─────────────────────────────────────────────
+  # phpMyAdmin (opsional, untuk debug DB)
+  # ─────────────────────────────────────────────
+  phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: elearning_phpmyadmin
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+      MYSQL_ROOT_PASSWORD: root_secret
+    networks:
+      - elearning_net
+    depends_on:
+      mysql:
+        condition: service_healthy
+    profiles:
+      - debug
+
+networks:
+  elearning_net:
+    driver: bridge
+
+volumes:
+  mysql_data:
+    driver: local
+  app_storage:
+    driver: local
